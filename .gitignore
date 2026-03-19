@@ -1,0 +1,18 @@
+# YOLO / dataset ve eğitim çıktı klasörleri
+train/
+test/
+valid/
+runs/
+outputs/
+
+# Model ağırlıkları (büyük dosyalar)
+*.pt
+
+# Python cache
+__pycache__/
+
+# IDE dosyaları
+.idea/
+
+# OS dosyaları
+.DS_Store
